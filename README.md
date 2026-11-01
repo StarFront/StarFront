@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://postimg.cc/mz4FFZr7" alt="Jorge R – Software Development | Data Analysis" width="100%"/>
+  <img src="https://i.postimg.cc/cHg72ryk/github-header-banner.png" alt="Jorge R – Software Development | Data Analysis" width="100%"/>
 </div>
 
 ---
